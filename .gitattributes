@@ -64,3 +64,4 @@
 
 # Ignore vendors
 Libraries/** linguist-vendored
+glad.c linguist-vendored
